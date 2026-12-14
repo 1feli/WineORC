@@ -1,3 +1,5 @@
+# this is *really* old and most revivals nowadays have their own linux launcher... how far we've come
+
 Fork from PlaceholderLabs WineORC script, with the addtion of more revivals, :P.
 
 This script is ***not supported, authorized, or afilliated in any way, shape or form*** by the official devs of these private-servers.
